@@ -1,6 +1,150 @@
 [
  {
   "category": "주식시장",
+  "title": "US defense chief presses for massive Pentagon spending boost",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/us-defense-chief-presses-for-massive-pentagon-spending-boost-5069353",
+  "published_iso": "2026-12-06T09:30:21+09:00",
+  "published_kst": "12/06 09:30"
+ },
+ {
+  "category": "주식시장",
+  "title": "These 4 drivers will support European stocks in 2027: HSBC",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/these-4-drivers-will-support-european-stocks-in-2027-hsbc-5069333",
+  "published_iso": "2026-12-06T08:58:47+09:00",
+  "published_kst": "12/06 08:58"
+ },
+ {
+  "category": "국내주식",
+  "title": "HSBC “2027년 유럽 증시 상승률 약 18% 전망”…4가지 동력 제시",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200561",
+  "published_iso": "2026-12-06T08:58:47+09:00",
+  "published_kst": "12/06 08:58"
+ },
+ {
+  "category": "국내주식",
+  "title": "[리더십] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 ’AI 전력망’으로",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200557",
+  "published_iso": "2026-12-06T07:35:17+09:00",
+  "published_kst": "12/06 07:35"
+ },
+ {
+  "category": "국내주식",
+  "title": "이마트 에브리데이, 통합 매입 효과…PL 매출 117% 뛰었다",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200547",
+  "published_iso": "2026-12-06T06:34:32+09:00",
+  "published_kst": "12/06 06:34"
+ },
+ {
+  "category": "경제",
+  "title": "Italy’s Meloni plans 2.5 bln energy aid package before 2027 election",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/italys-meloni-plans-25-bln-energy-aid-package-before-2027-election-5069224",
+  "published_iso": "2026-12-06T06:13:37+09:00",
+  "published_kst": "12/06 06:13"
+ },
+ {
+  "category": "국내경제",
+  "title": "멜로니, 2027년 총선 앞두고 25억 유로 에너지 지원 추진",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2200540",
+  "published_iso": "2026-12-06T06:13:37+09:00",
+  "published_kst": "12/06 06:13"
+ },
+ {
+  "category": "경제",
+  "title": "Barclays lists 10 U.S. policy wildcards for 2027",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/barclays-lists-10-us-policy-wildcards-for-2027-5069221",
+  "published_iso": "2026-12-06T06:02:32+09:00",
+  "published_kst": "12/06 06:02"
+ },
+ {
+  "category": "국내경제",
+  "title": "바클레이스, 2027년 미국 시장 흔들 정책 변수 10가지 제시",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2200538",
+  "published_iso": "2026-12-06T06:02:32+09:00",
+  "published_kst": "12/06 06:02"
+ },
+ {
+  "category": "국내주식",
+  "title": "삼전닉스가 끌어올린 잠재성장률 2.4%…’고령화·AI 둔화’ 경고등",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200532",
+  "published_iso": "2026-12-06T05:33:33+09:00",
+  "published_kst": "12/06 05:33"
+ },
+ {
+  "category": "주식시장",
+  "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+  "published_iso": "2026-12-06T03:48:24+09:00",
+  "published_kst": "12/06 03:48"
+ },
+ {
+  "category": "주식시장",
+  "title": "Anthropic and OpenAI say AI models found encryption flaws",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
+  "published_iso": "2026-12-06T03:17:44+09:00",
+  "published_kst": "12/06 03:17"
+ },
+ {
+  "category": "국내주식",
+  "title": "Anthropic·OpenAI “AI 모델 테스트 중 암호화 취약점 발견”",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200513",
+  "published_iso": "2026-12-06T03:17:44+09:00",
+  "published_kst": "12/06 03:17"
+ },
+ {
+  "category": "경제",
+  "title": "UK spy chief warns AI’s rapid growth risks surging beyond human control",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/uk-spy-chief-warns-ais-rapid-growth-risks-surging-beyond-human-control-5069101",
+  "published_iso": "2026-12-06T03:09:03+09:00",
+  "published_kst": "12/06 03:09"
+ },
+ {
+  "category": "국내경제",
+  "title": "영국 MI6 수장 “AI 급성장, 인간 통제 범위 벗어날 위험”",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2200511",
+  "published_iso": "2026-12-06T03:09:03+09:00",
+  "published_kst": "12/06 03:09"
+ },
+ {
+  "category": "주식시장",
+  "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+  "published_iso": "2026-12-06T02:54:23+09:00",
+  "published_kst": "12/06 02:54"
+ },
+ {
+  "category": "주식시장",
+  "title": "Mercedes-Benz seals €7 bln German investment deal with unions",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
+  "published_iso": "2026-12-06T02:33:54+09:00",
+  "published_kst": "12/06 02:33"
+ },
+ {
+  "category": "국내주식",
+  "title": "Mercedes-Benz, 노조와 독일 사업장에 70억 유로 투자 합의",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2200505",
+  "published_iso": "2026-12-06T02:33:54+09:00",
+  "published_kst": "12/06 02:33"
+ },
+ {
+  "category": "주식시장",
   "title": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026",
   "summary": "",
   "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
