@@ -1,1242 +1,578 @@
 [
  {
+  "category": "경제",
+  "title": "Europe is winning on the things money can’t buy. Here is how?",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721",
+  "published_iso": "2026-12-13T07:15:58+09:00",
+  "published_kst": "12/13 07:15"
+ },
+ {
+  "category": "국내경제",
+  "title": "유럽, 돈으로 살 수 없는 삶의 질에서 미국 앞서…이유는?",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2208467",
+  "published_iso": "2026-12-13T07:15:58+09:00",
+  "published_kst": "12/13 07:15"
+ },
+ {
+  "category": "주식시장",
+  "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
+  "published_iso": "2026-12-13T06:42:23+09:00",
+  "published_kst": "12/13 06:42"
+ },
+ {
+  "category": "경제",
+  "title": "Europe’s 2027 elections: Political uncertainty, but limited market risks, UBS says",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+  "published_iso": "2026-12-13T06:39:41+09:00",
+  "published_kst": "12/13 06:39"
+ },
+ {
+  "category": "국내경제",
+  "title": "유럽 2027년 선거, 정치 불확실성 커져도 시장 위험은 제한적: UBS",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2208464",
+  "published_iso": "2026-12-13T06:39:41+09:00",
+  "published_kst": "12/13 06:39"
+ },
+ {
+  "category": "주식시장",
+  "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
+  "published_iso": "2026-12-13T06:20:03+09:00",
+  "published_kst": "12/13 06:20"
+ },
+ {
   "category": "원자재",
-  "title": "Oil slips for third session on concerns about rising supplies, US economy",
+  "title": "Peruvian Senate votes to end informal mining scheme despite protests",
   "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
-  "published_iso": "2026-12-07T10:01:23+09:00",
-  "published_kst": "12/07 10:01"
+  "link": "https://www.investing.com/news/commodities-news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-5083690",
+  "published_iso": "2026-12-13T06:18:20+09:00",
+  "published_kst": "12/13 06:18"
  },
  {
   "category": "주식시장",
-  "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+  "title": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
-  "published_iso": "2026-12-07T10:01:04+09:00",
-  "published_kst": "12/07 10:01"
+  "link": "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
+  "published_iso": "2026-12-13T06:13:43+09:00",
+  "published_kst": "12/13 06:13"
+ },
+ {
+  "category": "국내주식",
+  "title": "펩시코, 주가·미국 매출 부진에 CEO 교체·전략 개편 검토 - WSJ",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208462",
+  "published_iso": "2026-12-13T06:13:43+09:00",
+  "published_kst": "12/13 06:13"
  },
  {
   "category": "주식시장",
-  "title": "US stocks step toward era of endless trade",
+  "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
-  "published_iso": "2026-12-07T10:00:46+09:00",
-  "published_kst": "12/07 10:00"
+  "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
+  "published_iso": "2026-12-13T06:06:20+09:00",
+  "published_kst": "12/13 06:06"
+ },
+ {
+  "category": "경제",
+  "title": "US VP Vance to tell top CEOs ’era of globalism is over’ ahead of Miami G20",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/us-vp-vance-to-tell-top-ceos-era-of-globalism-is-over-ahead-of-miami-g20-5083665",
+  "published_iso": "2026-12-13T05:24:45+09:00",
+  "published_kst": "12/13 05:24"
+ },
+ {
+  "category": "국내경제",
+  "title": "밴스 美 부통령, 마이애미 G20 앞두고 “세계화 시대 끝났다”",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2208454",
+  "published_iso": "2026-12-13T05:24:45+09:00",
+  "published_kst": "12/13 05:24"
  },
  {
   "category": "주식시장",
-  "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+  "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
-  "published_iso": "2026-12-07T09:54:43+09:00",
-  "published_kst": "12/07 09:54"
+  "link": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
+  "published_iso": "2026-12-13T05:21:31+09:00",
+  "published_kst": "12/13 05:21"
+ },
+ {
+  "category": "국내주식",
+  "title": "예금에서 투자로…유럽 가계의 자금 이동, 지속될까?",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208451",
+  "published_iso": "2026-12-13T05:21:31+09:00",
+  "published_kst": "12/13 05:21"
+ },
+ {
+  "category": "경제",
+  "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+  "published_iso": "2026-12-13T04:48:36+09:00",
+  "published_kst": "12/13 04:48"
  },
  {
   "category": "원자재",
-  "title": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting",
+  "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
   "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815",
-  "published_iso": "2026-12-07T09:45:03+09:00",
-  "published_kst": "12/07 09:45"
+  "link": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
+  "published_iso": "2026-12-13T03:36:19+09:00",
+  "published_kst": "12/13 03:36"
  },
  {
   "category": "원자재",
-  "title": "Oil prices steady after two-day decline as Gulf tensions persist",
+  "title": "Why silver must wait until next summer to outshine gold: strategist",
   "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814",
-  "published_iso": "2026-12-07T09:35:09+09:00",
-  "published_kst": "12/07 09:35"
- },
- {
-  "category": "국내주식",
-  "title": "’감자 고비’ 넘긴 부광유니파마…이제 법원의 시간",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200754",
-  "published_iso": "2026-12-07T09:24:23+09:00",
-  "published_kst": "12/07 09:24"
- },
- {
-  "category": "경제",
-  "title": "UK jobs market weakens again, recruiters say",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
-  "published_iso": "2026-12-07T09:06:19+09:00",
-  "published_kst": "12/07 09:06"
+  "link": "https://www.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5083632",
+  "published_iso": "2026-12-13T03:34:15+09:00",
+  "published_kst": "12/13 03:34"
  },
  {
   "category": "주식시장",
-  "title": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+  "title": "China summons GM, other US automakers over connected-vehicle security bill",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
-  "published_iso": "2026-12-07T09:04:28+09:00",
-  "published_kst": "12/07 09:04"
- },
- {
-  "category": "국내주식",
-  "title": "미 법무부, Alice Huang 외국 정부 대리인 활동 의혹 수사…CBS News",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200742",
-  "published_iso": "2026-12-07T09:04:28+09:00",
-  "published_kst": "12/07 09:04"
- },
- {
-  "category": "국내주식",
-  "title": "삼성전자 전장 사업 ’체급 확대’ 가속…하만, 유럽 공급망 관리 전문가 영입",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200736",
-  "published_iso": "2026-12-07T09:03:23+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "국내주식",
-  "title": "[단독] 하나은행, 中상하이 푸동지점 폐쇄…해외법인 수익성 제고 속도전",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200733",
-  "published_iso": "2026-12-07T09:03:21+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "국내주식",
-  "title": "[시론] 길목에 세운 톨게이트는 혁신이 아니다…두나무 창업자의 뜬금없는 ‘사표 떼쓰기’",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200731",
-  "published_iso": "2026-12-07T09:03:20+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "국내주식",
-  "title": "AI에 갈린 채용 전망…대기업 49.5% 축소, 중소 45.7% 확대",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200730",
-  "published_iso": "2026-12-07T09:03:17+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "국내주식",
-  "title": "[특파원] ‘부자 아빠’ 기요사키, 암호화폐 100% 처분...금융·보안업계 “암호 붕괴 증거 전무, 과장된 소음”",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200729",
-  "published_iso": "2026-12-07T09:03:16+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "국내주식",
-  "title": "[전망] 박현주 ‘증안펀드 100조’ 제안 부메랑…증권사 50% 분담땐 미래에셋 얼마 내나",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200728",
-  "published_iso": "2026-12-07T09:03:15+09:00",
-  "published_kst": "12/07 09:03"
- },
- {
-  "category": "주식시장",
-  "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
-  "published_iso": "2026-12-07T09:00:06+09:00",
-  "published_kst": "12/07 09:00"
- },
- {
-  "category": "국내주식",
-  "title": "미국 지수 선물, Nvidia 수사 우려 완화에 상승…연준 금리 인상 주목",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200739",
-  "published_iso": "2026-12-07T09:00:06+09:00",
-  "published_kst": "12/07 09:00"
- },
- {
-  "category": "주식시장",
-  "title": "Round-the-clock trading looms, bringing headaches and opportunities",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
-  "published_iso": "2026-12-07T08:54:23+09:00",
-  "published_kst": "12/07 08:54"
- },
- {
-  "category": "국내주식",
-  "title": "\"메모리 다음은 기판\"…심텍·티엘비 판가 30%대 껑충",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200738",
-  "published_iso": "2026-12-07T08:53:56+09:00",
-  "published_kst": "12/07 08:53"
- },
- {
-  "category": "주식시장",
-  "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
-  "published_iso": "2026-12-07T08:30:27+09:00",
-  "published_kst": "12/07 08:30"
- },
- {
-  "category": "주식시장",
-  "title": "Revenue at China military firms turns the corner after corruption crackdown",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown-5069785",
-  "published_iso": "2026-12-07T08:06:16+09:00",
-  "published_kst": "12/07 08:06"
+  "link": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+  "published_iso": "2026-12-13T03:30:18+09:00",
+  "published_kst": "12/13 03:30"
  },
  {
   "category": "경제",
-  "title": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+  "title": "Belgium in crisis as government collapses amid months-long budget spat",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
-  "published_iso": "2026-12-07T07:06:21+09:00",
-  "published_kst": "12/07 07:06"
+  "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
+  "published_iso": "2026-12-13T03:24:39+09:00",
+  "published_kst": "12/13 03:24"
  },
  {
   "category": "경제",
-  "title": "The world’s billionaires are getting richer faster than their numbers are growing",
+  "title": "Trump signs bill to avert government shutdown",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/the-worlds-billionaires-are-getting-richer-faster-than-their-numbers-are-growing-5069743",
-  "published_iso": "2026-12-07T06:09:52+09:00",
-  "published_kst": "12/07 06:09"
+  "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+  "published_iso": "2026-12-13T03:24:22+09:00",
+  "published_kst": "12/13 03:24"
  },
  {
-  "category": "국내경제",
-  "title": "전 세계 억만장자, 인원보다 자산이 더 빠르게 늘었다",
+  "category": "외환",
+  "title": "Bitcoin in the AI age: How real is the attack vector?",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200703",
-  "published_iso": "2026-12-07T06:09:52+09:00",
-  "published_kst": "12/07 06:09"
- },
- {
-  "category": "경제",
-  "title": "US NSA weighs sweeping restrictions on AI-powered cryptography research - Reuters",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/us-nsa-weighs-sweeping-restrictions-on-aipowered-cryptography-research--reuters-5069744",
-  "published_iso": "2026-12-07T06:09:01+09:00",
-  "published_kst": "12/07 06:09"
- },
- {
-  "category": "국내경제",
-  "title": "미 NSA, AI 활용 암호학 연구에 광범위한 제한 검토 - 로이터",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200701",
-  "published_iso": "2026-12-07T06:09:01+09:00",
-  "published_kst": "12/07 06:09"
+  "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+  "published_iso": "2026-12-13T03:21:53+09:00",
+  "published_kst": "12/13 03:21"
  },
  {
   "category": "주식시장",
-  "title": "Riyadh’s iconic Faisaliah Tower struck by drone in Houthi attack",
+  "title": "CYBER MONDAY EXTENDED SALE: Find the market’s best deals with 55% off InvestingPro",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
-  "published_iso": "2026-12-07T05:36:18+09:00",
-  "published_kst": "12/07 05:36"
- },
- {
-  "category": "경제",
-  "title": "ECB’s Moulin says December rate hike ’probably necessary’",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-  "published_iso": "2026-12-07T04:46:12+09:00",
-  "published_kst": "12/07 04:46"
- },
- {
-  "category": "국내경제",
-  "title": "ECB의 Emmanuel Moulin “12월 금리 인상, 아마 필요”",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200696",
-  "published_iso": "2026-12-07T04:46:12+09:00",
-  "published_kst": "12/07 04:46"
- },
- {
-  "category": "경제",
-  "title": "Saudi envoy confronts Iran at Doha Forum as Houthi drone hits Riyadh tower",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
-  "published_iso": "2026-12-07T04:22:41+09:00",
-  "published_kst": "12/07 04:22"
- },
- {
-  "category": "주식시장",
-  "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
-  "published_iso": "2026-12-07T00:48:17+09:00",
-  "published_kst": "12/07 00:48"
- },
- {
-  "category": "경제",
-  "title": "Ukraine, IMF reach staff-level deal to unlock $1.6 bln in wartime aid",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/ukraine-imf-reach-stafflevel-deal-to-unlock-16-bln-in-wartime-aid-5069666",
-  "published_iso": "2026-12-07T00:23:21+09:00",
-  "published_kst": "12/07 00:23"
- },
- {
-  "category": "국내경제",
-  "title": "우크라이나·IMF, 전시 지원금 16억 달러 지급 위한 실무 합의",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200674",
-  "published_iso": "2026-12-07T00:23:21+09:00",
-  "published_kst": "12/07 00:23"
- },
- {
-  "category": "경제",
-  "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/meloni-and-le-pen-seek-to-mend-ties-as-europes-right-eyes-electoral-gains-5069541",
-  "published_iso": "2026-12-07T00:18:19+09:00",
-  "published_kst": "12/07 00:18"
- },
- {
-  "category": "경제",
-  "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
-  "published_iso": "2026-12-06T23:00:26+09:00",
-  "published_kst": "12/06 23:00"
- },
- {
-  "category": "주식시장",
-  "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.33%",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
-  "published_iso": "2026-12-06T21:45:03+09:00",
-  "published_kst": "12/06 21:45"
- },
- {
-  "category": "주식시장",
-  "title": "Authentic Brands Group lines up banks for $25-$30 bln New York IPO - Sky News",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/authentic-brands-group-lines-up-banks-for-2530-bln-new-york-ipo--sky-news-5069617",
-  "published_iso": "2026-12-06T21:32:49+09:00",
-  "published_kst": "12/06 21:32"
+  "link": "https://www.investing.com/news/stock-market-news/cyber-monday-extended-sale-find-the-markets-best-deals-with-55-off-investingpro-5083630",
+  "published_iso": "2026-12-13T03:21:07+09:00",
+  "published_kst": "12/13 03:21"
  },
  {
   "category": "국내주식",
-  "title": "Authentic Brands Group, 뉴욕 IPO 주관사 선정 추진…기업가치 최대 300억 달러 - Sky News",
+  "title": "사이버 먼데이 연장 세일: InvestingPro 55% 할인으로 투자 기회 찾기",
   "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200661",
-  "published_iso": "2026-12-06T21:32:49+09:00",
-  "published_kst": "12/06 21:32"
- },
- {
-  "category": "주식시장",
-  "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
-  "published_iso": "2026-12-06T20:54:41+09:00",
-  "published_kst": "12/06 20:54"
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208433",
+  "published_iso": "2026-12-13T03:21:07+09:00",
+  "published_kst": "12/13 03:21"
  },
  {
   "category": "경제",
-  "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify",
+  "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call-  FT",
   "summary": "",
   "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-  "published_iso": "2026-12-06T19:20:44+09:00",
-  "published_kst": "12/06 19:20"
- },
- {
-  "category": "국내경제",
-  "title": "우크라이나 드론, 러시아 공장 공격…국경 넘어 공방 격화",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200646",
-  "published_iso": "2026-12-06T19:20:44+09:00",
-  "published_kst": "12/06 19:20"
- },
- {
-  "category": "국내주식",
-  "title": "GS건설, 이틀 새 1.6조 수주…정비사업 11년 만에 최대",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200644",
-  "published_iso": "2026-12-06T19:14:05+09:00",
-  "published_kst": "12/06 19:14"
- },
- {
-  "category": "주식시장",
-  "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
-  "published_iso": "2026-12-06T19:00:02+09:00",
-  "published_kst": "12/06 19:00"
+  "published_iso": "2026-12-13T02:36:01+09:00",
+  "published_kst": "12/13 02:36"
  },
  {
   "category": "경제",
-  "title": "China finds AI training data compliance issues at over 60% of inspected firms",
+  "title": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/china-finds-ai-training-data-compliance-issues-at-over-60-of-inspected-firms-5069562",
-  "published_iso": "2026-12-06T18:42:12+09:00",
-  "published_kst": "12/06 18:42"
+  "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+  "published_iso": "2026-12-13T01:25:38+09:00",
+  "published_kst": "12/13 01:25"
  },
  {
-  "category": "국내경제",
-  "title": "중국, AI 훈련 데이터 점검 기업 60% 이상에서 규정 준수 문제 발견",
+  "category": "원자재",
+  "title": "Trump to host Xi for dinner at end of G20 summit",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200642",
-  "published_iso": "2026-12-06T18:42:12+09:00",
-  "published_kst": "12/06 18:42"
- },
- {
-  "category": "경제",
-  "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540",
-  "published_iso": "2026-12-06T18:24:22+09:00",
-  "published_kst": "12/06 18:24"
+  "link": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+  "published_iso": "2026-12-13T01:24:23+09:00",
+  "published_kst": "12/13 01:24"
  },
  {
   "category": "경제",
-  "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+  "title": "Trump to host Xi for dinner at end of Miami G20 summit - Reuters",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-  "published_iso": "2026-12-06T18:12:19+09:00",
-  "published_kst": "12/06 18:12"
+  "link": "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
+  "published_iso": "2026-12-13T01:07:46+09:00",
+  "published_kst": "12/13 01:07"
+ },
+ {
+  "category": "국내경제",
+  "title": "트럼프, 마이애미 G20 폐막 후 시진핑과 만찬 예정 - 로이터",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2208428",
+  "published_iso": "2026-12-13T01:07:46+09:00",
+  "published_kst": "12/13 01:07"
  },
  {
   "category": "주식시장",
-  "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
+  "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-  "published_iso": "2026-12-06T18:05:02+09:00",
-  "published_kst": "12/06 18:05"
+  "link": "https://www.investing.com/news/stock-market-news/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-5083597",
+  "published_iso": "2026-12-13T00:54:17+09:00",
+  "published_kst": "12/13 00:54"
+ },
+ {
+  "category": "주식시장",
+  "title": "Milstein Properties surrenders 2 luxury Manhattan apartment towers to UBS affilite",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/milstein-properties-surrenders-2-luxury-manhattan-apartment-towers-to-ubs-affilite-5083592",
+  "published_iso": "2026-12-13T00:08:26+09:00",
+  "published_kst": "12/13 00:08"
  },
  {
   "category": "국내주식",
-  "title": "일본은행, 기준금리 1.5% 인상 계획 정부에 전달 - 교도통신",
+  "title": "Milstein Properties, 맨해튼 고급 아파트 2개 동 UBS 계열사에 넘겨",
   "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200638",
-  "published_iso": "2026-12-06T18:05:02+09:00",
-  "published_kst": "12/06 18:05"
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208422",
+  "published_iso": "2026-12-13T00:08:26+09:00",
+  "published_kst": "12/13 00:08"
  },
  {
   "category": "경제",
-  "title": "North Korea hails stronger China ties following Kim’s landmark Beijing visit",
+  "title": "Belgian PM Bart De Wever resigns after coalition budget talks collapse",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/north-korea-hails-stronger-china-ties-following-kims-landmark-beijing-visit-5069544",
-  "published_iso": "2026-12-06T17:19:52+09:00",
-  "published_kst": "12/06 17:19"
+  "link": "https://www.investing.com/news/economy-news/belgian-pm-bart-de-wever-resigns-after-coalition-budget-talks-collapse-5083583",
+  "published_iso": "2026-12-12T23:48:55+09:00",
+  "published_kst": "12/12 23:48"
  },
  {
   "category": "국내경제",
-  "title": "북한, 김정은의 베이징 방문 이후 중국과의 관계 강화 강조",
+  "title": "벨기에 총리 바르트 더 베버, 연정 예산 협상 결렬에 사임",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200635",
-  "published_iso": "2026-12-06T17:19:52+09:00",
-  "published_kst": "12/06 17:19"
+  "link": "https://kr.investing.com/news/economy-news/article-2208416",
+  "published_iso": "2026-12-12T23:48:55+09:00",
+  "published_kst": "12/12 23:48"
  },
  {
-  "category": "경제",
-  "title": "Putin unlikely to consider Ukraine peace deal before spring, CIA chief says",
+  "category": "주식시장",
+  "title": "European airlines reel from wave of data breaches",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/putin-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-says-5069442",
-  "published_iso": "2026-12-06T14:08:41+09:00",
-  "published_kst": "12/06 14:08"
+  "link": "https://www.investing.com/news/stock-market-news/european-airlines-reel-from-wave-of-data-breaches-5083574",
+  "published_iso": "2026-12-12T23:08:19+09:00",
+  "published_kst": "12/12 23:08"
+ },
+ {
+  "category": "국내주식",
+  "title": "유럽 항공사들, 잇단 고객정보 유출 사고에 비상",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208412",
+  "published_iso": "2026-12-12T23:08:19+09:00",
+  "published_kst": "12/12 23:08"
+ },
+ {
+  "category": "국내주식",
+  "title": "중국, 커넥티드 차량 금지 법안 관련 제너럴 모터스 등 미국 업체 소환",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208392",
+  "published_iso": "2026-12-12T21:30:00+09:00",
+  "published_kst": "12/12 21:30"
+ },
+ {
+  "category": "국내주식",
+  "title": "김남구 한국투자금융 회장의 결실, 카디프생명 품고 보험업 첫발",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208390",
+  "published_iso": "2026-12-12T21:25:02+09:00",
+  "published_kst": "12/12 21:25"
+ },
+ {
+  "category": "국내주식",
+  "title": "Anthropic 첫 주요 투자자, 신규 AI 모델 훈련 중단 촉구 - FT",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208385",
+  "published_iso": "2026-12-12T20:53:22+09:00",
+  "published_kst": "12/12 20:53"
+ },
+ {
+  "category": "국내주식",
+  "title": "AI 투자 회복 땐 2027년 유럽 증시, 미국 증시에 뒤처질 가능성",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208377",
+  "published_iso": "2026-12-12T20:04:03+09:00",
+  "published_kst": "12/12 20:04"
+ },
+ {
+  "category": "국내주식",
+  "title": "Alice Huang, 퇴임 후에도 Megaspeed 운영에 관여 - 로이터",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2208371",
+  "published_iso": "2026-12-12T19:24:11+09:00",
+  "published_kst": "12/12 19:24"
  },
  {
   "category": "국내경제",
-  "title": "CIA 국장 “푸틴, 내년 봄 전 우크라이나 평화협상 고려 가능성 낮아”",
+  "title": "유럽의 인구 고령화 시계가 빨라지고 있다",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200607",
-  "published_iso": "2026-12-06T14:08:41+09:00",
-  "published_kst": "12/06 14:08"
- },
- {
-  "category": "주식시장",
-  "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
-  "published_iso": "2026-12-06T14:06:17+09:00",
-  "published_kst": "12/06 14:06"
- },
- {
-  "category": "경제",
-  "title": "Hegseth urges Japan to boost defense spending ahead of security review",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
-  "published_iso": "2026-12-06T13:20:41+09:00",
-  "published_kst": "12/06 13:20"
+  "link": "https://kr.investing.com/news/economy-news/article-2208365",
+  "published_iso": "2026-12-12T18:45:09+09:00",
+  "published_kst": "12/12 18:45"
  },
  {
   "category": "국내경제",
-  "title": "헤그세스 미 국방장관, 안보전략 개정 앞둔 일본에 방위비 증액 촉구",
+  "title": "버넘 영국 총리, 10년 계획 발표 앞두고 경제적 압박 가중",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200603",
-  "published_iso": "2026-12-06T13:20:41+09:00",
-  "published_kst": "12/06 13:20"
+  "link": "https://kr.investing.com/news/economy-news/article-2208357",
+  "published_iso": "2026-12-12T17:19:11+09:00",
+  "published_kst": "12/12 17:19"
  },
  {
   "category": "국내경제",
-  "title": "CIA 국장 “미국 봉쇄로 이란 석유 수입 연말까지 사라질 수도”",
+  "title": "이란, 호르무즈 넘어 푸자이라 앞바다까지 상선 공격 확대",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200601",
-  "published_iso": "2026-12-06T12:41:20+09:00",
-  "published_kst": "12/06 12:41"
- },
- {
-  "category": "주식시장",
-  "title": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
-  "published_iso": "2026-12-06T12:01:15+09:00",
-  "published_kst": "12/06 12:01"
- },
- {
-  "category": "국내주식",
-  "title": "기술주 급락은 매수 기회일까? UBS가 짚은 핵심 위험",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200599",
-  "published_iso": "2026-12-06T12:01:15+09:00",
-  "published_kst": "12/06 12:01"
- },
- {
-  "category": "국내주식",
-  "title": "삼전닉스 반도체 7천억달러 시대 열린다…내년 수출 1.4조달러 질주",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200597",
-  "published_iso": "2026-12-06T11:38:25+09:00",
-  "published_kst": "12/06 11:38"
- },
- {
-  "category": "실적",
-  "title": "Imperial Petroleum earnings beat by $0.57, revenue topped estimates",
-  "summary": "",
-  "link": "https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
-  "published_iso": "2026-12-06T11:11:29+09:00",
-  "published_kst": "12/06 11:11"
- },
- {
-  "category": "주식시장",
-  "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
-  "published_iso": "2026-12-06T10:43:35+09:00",
-  "published_kst": "12/06 10:43"
- },
- {
-  "category": "국내주식",
-  "title": "중국 주요 펀드, 기술주 급락에 AI 넘어 투자처 다변화",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200589",
-  "published_iso": "2026-12-06T10:43:35+09:00",
-  "published_kst": "12/06 10:43"
+  "link": "https://kr.investing.com/news/economy-news/article-2208348",
+  "published_iso": "2026-12-12T15:41:55+09:00",
+  "published_kst": "12/12 15:41"
  },
  {
   "category": "국내경제",
-  "title": "미 국방부, 탄약 비축량 보충에 450억 달러 필요…1조5,000억 달러 국방예산 추진",
+  "title": "트럼프, 사우디의 이스라엘 관계 정상화까지 원자력 협정 승인 보류 - WSJ",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200587",
-  "published_iso": "2026-12-06T10:07:21+09:00",
-  "published_kst": "12/06 10:07"
+  "link": "https://kr.investing.com/news/economy-news/article-2208241",
+  "published_iso": "2026-12-12T09:18:48+09:00",
+  "published_kst": "12/12 09:18"
  },
  {
-  "category": "주식시장",
-  "title": "US defense chief presses for massive Pentagon spending boost",
+  "category": "원자재",
+  "title": "Texas OKs draft permit for discharging oil-drilling waste water in rivers",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-defense-chief-presses-for-massive-pentagon-spending-boost-5069353",
-  "published_iso": "2026-12-06T09:30:21+09:00",
-  "published_kst": "12/06 09:30"
+  "link": "https://www.investing.com/news/commodities-news/texas-oks-draft-permit-for-discharging-oildrilling-waste-water-in-rivers-5082946",
+  "published_iso": "2026-12-12T08:48:22+09:00",
+  "published_kst": "12/12 08:48"
  },
  {
-  "category": "주식시장",
-  "title": "These 4 drivers will support European stocks in 2027: HSBC",
+  "category": "원자재",
+  "title": "Kyiv car bomb kills general, 25 people dead in ’insane’ bus strikes",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/these-4-drivers-will-support-european-stocks-in-2027-hsbc-5069333",
-  "published_iso": "2026-12-06T08:58:47+09:00",
-  "published_kst": "12/06 08:58"
+  "link": "https://www.investing.com/news/commodities-news/kyiv-blast-kills-general-ukraine-calls-attack-terrorism-5082272",
+  "published_iso": "2026-12-12T08:30:27+09:00",
+  "published_kst": "12/12 08:30"
  },
  {
-  "category": "국내주식",
-  "title": "HSBC “2027년 유럽 증시 상승률 약 18% 전망”…4가지 동력 제시",
+  "category": "원자재",
+  "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
   "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200561",
-  "published_iso": "2026-12-06T08:58:47+09:00",
-  "published_kst": "12/06 08:58"
+  "link": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+  "published_iso": "2026-12-12T07:12:56+09:00",
+  "published_kst": "12/12 07:12"
  },
  {
-  "category": "국내주식",
-  "title": "[리더십] 정승일 SK이노베이션 총괄사장, 전기화 승부수…정유 넘어 ’AI 전력망’으로",
+  "category": "원자재",
+  "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
   "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200557",
-  "published_iso": "2026-12-06T07:35:17+09:00",
-  "published_kst": "12/06 07:35"
+  "link": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+  "published_iso": "2026-12-12T06:39:17+09:00",
+  "published_kst": "12/12 06:39"
  },
  {
-  "category": "국내주식",
-  "title": "이마트 에브리데이, 통합 매입 효과…PL 매출 117% 뛰었다",
+  "category": "원자재",
+  "title": "US House passes five-year farm bill, including food-aid provision backed by Democrats",
   "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200547",
-  "published_iso": "2026-12-06T06:34:32+09:00",
-  "published_kst": "12/06 06:34"
+  "link": "https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
+  "published_iso": "2026-12-12T05:55:12+09:00",
+  "published_kst": "12/12 05:55"
  },
  {
-  "category": "경제",
-  "title": "Italy’s Meloni plans 2.5 bln energy aid package before 2027 election",
+  "category": "원자재",
+  "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
   "summary": "",
-  "link": "https://www.investing.com/news/economy-news/italys-meloni-plans-25-bln-energy-aid-package-before-2027-election-5069224",
-  "published_iso": "2026-12-06T06:13:37+09:00",
-  "published_kst": "12/06 06:13"
- },
- {
-  "category": "국내경제",
-  "title": "멜로니, 2027년 총선 앞두고 25억 유로 에너지 지원 추진",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200540",
-  "published_iso": "2026-12-06T06:13:37+09:00",
-  "published_kst": "12/06 06:13"
- },
- {
-  "category": "경제",
-  "title": "Barclays lists 10 U.S. policy wildcards for 2027",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/barclays-lists-10-us-policy-wildcards-for-2027-5069221",
-  "published_iso": "2026-12-06T06:02:32+09:00",
-  "published_kst": "12/06 06:02"
+  "link": "https://www.investing.com/news/commodities-news/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread-5082567",
+  "published_iso": "2026-12-12T04:54:45+09:00",
+  "published_kst": "12/12 04:54"
  },
  {
   "category": "국내경제",
-  "title": "바클레이스, 2027년 미국 시장 흔들 정책 변수 10가지 제시",
+  "title": "연준 쿡 이사 “변동성 속에서도 금융시스템 견조”",
   "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200538",
-  "published_iso": "2026-12-06T06:02:32+09:00",
-  "published_kst": "12/06 06:02"
- },
- {
-  "category": "국내주식",
-  "title": "삼전닉스가 끌어올린 잠재성장률 2.4%…’고령화·AI 둔화’ 경고등",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200532",
-  "published_iso": "2026-12-06T05:33:33+09:00",
-  "published_kst": "12/06 05:33"
- },
- {
-  "category": "주식시장",
-  "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
-  "published_iso": "2026-12-06T03:48:24+09:00",
-  "published_kst": "12/06 03:48"
- },
- {
-  "category": "주식시장",
-  "title": "Anthropic and OpenAI say AI models found encryption flaws",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
-  "published_iso": "2026-12-06T03:17:44+09:00",
-  "published_kst": "12/06 03:17"
- },
- {
-  "category": "국내주식",
-  "title": "Anthropic·OpenAI “AI 모델 테스트 중 암호화 취약점 발견”",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200513",
-  "published_iso": "2026-12-06T03:17:44+09:00",
-  "published_kst": "12/06 03:17"
- },
- {
-  "category": "경제",
-  "title": "UK spy chief warns AI’s rapid growth risks surging beyond human control",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/uk-spy-chief-warns-ais-rapid-growth-risks-surging-beyond-human-control-5069101",
-  "published_iso": "2026-12-06T03:09:03+09:00",
-  "published_kst": "12/06 03:09"
- },
- {
-  "category": "국내경제",
-  "title": "영국 MI6 수장 “AI 급성장, 인간 통제 범위 벗어날 위험”",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200511",
-  "published_iso": "2026-12-06T03:09:03+09:00",
-  "published_kst": "12/06 03:09"
- },
- {
-  "category": "주식시장",
-  "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-  "published_iso": "2026-12-06T02:54:23+09:00",
-  "published_kst": "12/06 02:54"
- },
- {
-  "category": "주식시장",
-  "title": "Mercedes-Benz seals €7 bln German investment deal with unions",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
-  "published_iso": "2026-12-06T02:33:54+09:00",
-  "published_kst": "12/06 02:33"
- },
- {
-  "category": "국내주식",
-  "title": "Mercedes-Benz, 노조와 독일 사업장에 70억 유로 투자 합의",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200505",
-  "published_iso": "2026-12-06T02:33:54+09:00",
-  "published_kst": "12/06 02:33"
- },
- {
-  "category": "주식시장",
-  "title": "Investing.com’s stocks to watch in the week ahead: December 7–11, 2026",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
-  "published_iso": "2026-12-06T00:59:44+09:00",
-  "published_kst": "12/06 00:59"
- },
- {
-  "category": "국내주식",
-  "title": "Investing.com이 선정한 12월 7~11일 주목할 미국 주식",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200487",
-  "published_iso": "2026-12-06T00:59:44+09:00",
-  "published_kst": "12/06 00:59"
- },
- {
-  "category": "주식시장",
-  "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-  "published_iso": "2026-12-06T00:58:30+09:00",
-  "published_kst": "12/06 00:58"
- },
- {
-  "category": "국내주식",
-  "title": "머스크 “대규모 AI 칩 임대료 급등…소규모 클러스터는 하락”",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200484",
-  "published_iso": "2026-12-06T00:58:30+09:00",
-  "published_kst": "12/06 00:58"
- },
- {
-  "category": "주식시장",
-  "title": "Militants kill 5 at Barrick’s military-guarded Pakistan gold mine, foreign hostages held, 950 rescued",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-  "published_iso": "2026-12-06T00:30:20+09:00",
-  "published_kst": "12/06 00:30"
- },
- {
-  "category": "경제",
-  "title": "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
-  "published_iso": "2026-12-05T23:49:22+09:00",
-  "published_kst": "12/05 23:49"
- },
- {
-  "category": "주식시장",
-  "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-  "published_iso": "2026-12-05T23:30:21+09:00",
-  "published_kst": "12/05 23:30"
- },
- {
-  "category": "주식시장",
-  "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-  "published_iso": "2026-12-05T23:07:45+09:00",
-  "published_kst": "12/05 23:07"
- },
- {
-  "category": "국내주식",
-  "title": "모건 스탠리의 매수 신호…유럽 증시 반등 가능성은?",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200476",
-  "published_iso": "2026-12-05T23:07:45+09:00",
-  "published_kst": "12/05 23:07"
- },
- {
-  "category": "주식시장",
-  "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-  "published_iso": "2026-12-05T23:00:22+09:00",
-  "published_kst": "12/05 23:00"
+  "link": "https://kr.investing.com/news/economy-news/article-2208077",
+  "published_iso": "2026-12-12T04:26:05+09:00",
+  "published_kst": "12/12 04:26"
  },
  {
   "category": "외환",
-  "title": "Bitcoin down 13.8% at $41,399",
+  "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
   "summary": "",
-  "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
-  "published_iso": "2026-12-05T22:18:22+09:00",
-  "published_kst": "12/05 22:18"
+  "link": "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
+  "published_iso": "2026-12-11T23:57:54+09:00",
+  "published_kst": "12/11 23:57"
  },
  {
-  "category": "주식시장",
-  "title": "NHTSA closes Tesla unintended acceleration recall petition",
+  "category": "실적",
+  "title": "Phenixfin earnings missed by $1.23, revenue topped estimates",
   "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/nhtsa-closes-tesla-unintended-acceleration-recall-petition-5068930",
-  "published_iso": "2026-12-05T21:41:43+09:00",
-  "published_kst": "12/05 21:41"
- },
- {
-  "category": "국내주식",
-  "title": "NHTSA, 테슬라 급발진 관련 리콜 청원 종결",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200469",
-  "published_iso": "2026-12-05T21:41:43+09:00",
-  "published_kst": "12/05 21:41"
- },
- {
-  "category": "주식시장",
-  "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/us-rejects-petition-seeking-recall-of-22-million-tesla-vehicles-over-acceleration-claims-5068929",
-  "published_iso": "2026-12-05T21:36:19+09:00",
-  "published_kst": "12/05 21:36"
- },
- {
-  "category": "경제",
-  "title": "China and France pledge stronger economic ties in video call - report",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/china-and-france-pledge-stronger-economic-ties-in-video-call--report-5068919",
-  "published_iso": "2026-12-05T21:20:03+09:00",
-  "published_kst": "12/05 21:20"
- },
- {
-  "category": "국내경제",
-  "title": "중국·프랑스, 화상통화서 경제 협력 강화 합의 - 보도",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200467",
-  "published_iso": "2026-12-05T21:20:03+09:00",
-  "published_kst": "12/05 21:20"
- },
- {
-  "category": "주식시장",
-  "title": "When will AI break today’s encryption? Analyst shares his forecast",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/when-will-ai-break-todays-encryption-analyst-shares-his-forecast-5068910",
-  "published_iso": "2026-12-05T21:14:46+09:00",
-  "published_kst": "12/05 21:14"
- },
- {
-  "category": "국내주식",
-  "title": "AI는 언제 현재의 암호화를 깰까? 번스타인의 전망",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200463",
-  "published_iso": "2026-12-05T21:14:46+09:00",
-  "published_kst": "12/05 21:14"
- },
- {
-  "category": "주식시장",
-  "title": "World Bank aims to match record $100 billion funding round for poorest nations",
-  "summary": "",
-  "link": "https://www.investing.com/news/stock-market-news/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations-5068908",
-  "published_iso": "2026-12-05T21:06:21+09:00",
-  "published_kst": "12/05 21:06"
- },
- {
-  "category": "국내주식",
-  "title": "[가상자산] 비트코인 6000만원선 무너져…52주 최저 경신",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200457",
-  "published_iso": "2026-12-05T20:57:28+09:00",
-  "published_kst": "12/05 20:57"
- },
- {
-  "category": "국내주식",
-  "title": "이탈리아, AI·양자컴퓨팅 위협에 암호화 체계 재정비 촉구",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200435",
-  "published_iso": "2026-12-05T19:56:13+09:00",
-  "published_kst": "12/05 19:56"
- },
- {
-  "category": "경제",
-  "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/binance-launches-10-million-program-to-help-crypto-prepare-for-aidriven-encryption-threats-5068756",
-  "published_iso": "2026-12-05T18:36:19+09:00",
-  "published_kst": "12/05 18:36"
- },
- {
-  "category": "경제",
-  "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742",
-  "published_iso": "2026-12-05T18:24:31+09:00",
-  "published_kst": "12/05 18:24"
- },
- {
-  "category": "국내경제",
-  "title": "사우디아라비아, 공급 회복에 1월 아시아 원유 판매가격 인하",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200406",
-  "published_iso": "2026-12-05T18:24:31+09:00",
-  "published_kst": "12/05 18:24"
- },
- {
-  "category": "경제",
-  "title": "Burnham’s 10-year UK economic plan faces AI and fiscal challenges - Bloomberg",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/burnhams-10year-uk-economic-plan-faces-ai-and-fiscal-challenges--bloomberg-5068727",
-  "published_iso": "2026-12-05T17:51:35+09:00",
-  "published_kst": "12/05 17:51"
- },
- {
-  "category": "국내경제",
-  "title": "번햄 영국 총리의 10개년 경제 계획, AI·재정 문제 직면 - 블룸버그",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200401",
-  "published_iso": "2026-12-05T17:51:35+09:00",
-  "published_kst": "12/05 17:51"
- },
- {
-  "category": "국내주식",
-  "title": "[분석] 강진수 부사장 금탑산업훈장에 담긴 SK하이닉스 공급망 전략",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200389",
-  "published_iso": "2026-12-05T16:54:25+09:00",
-  "published_kst": "12/05 16:54"
- },
- {
-  "category": "국내경제",
-  "title": "이란 “미국, 전쟁 목표 달성 못 해”…F-16은 미군 오인 격추 주장",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200384",
-  "published_iso": "2026-12-05T16:27:08+09:00",
-  "published_kst": "12/05 16:27"
- },
- {
-  "category": "경제",
-  "title": "Japan weighs $18.8 billion annual household support program - Nikkei",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
-  "published_iso": "2026-12-05T15:10:38+09:00",
-  "published_kst": "12/05 15:10"
- },
- {
-  "category": "국내경제",
-  "title": "일본, 연간 최대 188억 달러 규모 가계 지원책 검토 - Nikkei",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200371",
-  "published_iso": "2026-12-05T15:10:38+09:00",
-  "published_kst": "12/05 15:10"
- },
- {
-  "category": "경제",
-  "title": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
-  "published_iso": "2026-12-05T14:30:48+09:00",
-  "published_kst": "12/05 14:30"
- },
- {
-  "category": "국내경제",
-  "title": "트럼프, 마이크 왈츠 유엔 대사를 백악관 대변인에 임명",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200368",
-  "published_iso": "2026-12-05T14:30:48+09:00",
-  "published_kst": "12/05 14:30"
- },
- {
-  "category": "국내주식",
-  "title": "[분석] 람보르기니도 고객정보 뚫렸다…명품 고객 노린 ’코인 피싱’",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200351",
-  "published_iso": "2026-12-05T13:22:00+09:00",
-  "published_kst": "12/05 13:22"
- },
- {
-  "category": "국내주식",
-  "title": "[단독] 람보르기니 고객정보 유출…’LAMBO 토큰’ 사기 경보",
-  "summary": "",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2200349",
-  "published_iso": "2026-12-05T12:51:24+09:00",
-  "published_kst": "12/05 12:51"
- },
- {
-  "category": "경제",
-  "title": "Japan eyes household support programme of up to $18.8 billion a year, Nikkei says",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/japan-eyes-household-support-programme-of-up-to-188-billion-a-year-nikkei-says-5068524",
-  "published_iso": "2026-12-05T12:12:21+09:00",
-  "published_kst": "12/05 12:12"
- },
- {
-  "category": "경제",
-  "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
-  "published_iso": "2026-12-05T11:36:22+09:00",
-  "published_kst": "12/05 11:36"
- },
- {
-  "category": "경제",
-  "title": "Is the global power gridlock easing?",
-  "summary": "",
-  "link": "https://www.investing.com/news/economy-news/is-the-global-power-gridlock-easing-5068375",
-  "published_iso": "2026-12-05T09:20:16+09:00",
-  "published_kst": "12/05 09:20"
- },
- {
-  "category": "국내경제",
-  "title": "글로벌 전력망 병목현상, 완화되고 있나?",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200262",
-  "published_iso": "2026-12-05T09:20:16+09:00",
-  "published_kst": "12/05 09:20"
- },
- {
-  "category": "원자재",
-  "title": "Iranian president says Iran is ready for dialogue with US",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
-  "published_iso": "2026-12-05T09:12:22+09:00",
-  "published_kst": "12/05 09:12"
- },
- {
-  "category": "국내경제",
-  "title": "미 F-16 전투기 호르무즈 해협 인근 추락…조종사 구조 - WSJ",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200228",
-  "published_iso": "2026-12-05T08:26:11+09:00",
-  "published_kst": "12/05 08:26"
- },
- {
-  "category": "원자재",
-  "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-  "published_iso": "2026-12-05T07:15:17+09:00",
-  "published_kst": "12/05 07:15"
+  "link": "https://www.investing.com/news/earnings/phenixfin-earnings-missed-by-123-revenue-topped-estimates-5082156",
+  "published_iso": "2026-12-11T23:12:09+09:00",
+  "published_kst": "12/11 23:12"
  },
  {
   "category": "외환",
-  "title": "Dollar retreats after US jobs data but gained for sixth straight week",
+  "title": "Which major currencies have the strongest setup for the next 6 to 12 months?",
   "summary": "",
-  "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-  "published_iso": "2026-12-05T07:08:38+09:00",
-  "published_kst": "12/05 07:08"
- },
- {
-  "category": "원자재",
-  "title": "Oil extends drop as oil supply forecasts overshadow Middle East tensions",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012",
-  "published_iso": "2026-12-05T06:50:12+09:00",
-  "published_kst": "12/05 06:50"
- },
- {
-  "category": "국내경제",
-  "title": "헤지펀드, 브렌트유 상승 베팅 8월 이후 가장 빠르게 확대",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200140",
-  "published_iso": "2026-12-05T06:45:04+09:00",
-  "published_kst": "12/05 06:45"
- },
- {
-  "category": "원자재",
-  "title": "Qatar’s emir, Trump discuss regional diplomacy, maritime security and Gaza",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/qatars-emir-trump-discuss-regional-diplomacy-maritime-security-and-gaza-5067958",
-  "published_iso": "2026-12-05T05:42:41+09:00",
-  "published_kst": "12/05 05:42"
- },
- {
-  "category": "국내경제",
-  "title": "AI 활용한 미국 정부망 사이버 공격에 보안 우려 확산",
-  "summary": "",
-  "link": "https://kr.investing.com/news/economy-news/article-2200072",
-  "published_iso": "2026-12-05T05:33:38+09:00",
-  "published_kst": "12/05 05:33"
- },
- {
-  "category": "원자재",
-  "title": "Oil falls after US employment declines, crude inventories build",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931",
-  "published_iso": "2026-12-05T05:18:45+09:00",
-  "published_kst": "12/05 05:18"
- },
- {
-  "category": "경제지표",
-  "title": "Brazil’s trade surplus rises 33% as higher oil prices boost exports",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
-  "published_iso": "2026-12-05T03:49:08+09:00",
-  "published_kst": "12/05 03:49"
- },
- {
-  "category": "경제지표",
-  "title": "US farm income drops nearly 15% despite surging government payments",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/us-farm-income-drops-nearly-15-despite-surging-government-payments-5067840",
-  "published_iso": "2026-12-05T03:18:26+09:00",
-  "published_kst": "12/05 03:18"
- },
- {
-  "category": "경제지표",
-  "title": "Trump gets taste of more aggressive Congress a month before Democrats take over",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump-5065932",
-  "published_iso": "2026-12-05T03:00:39+09:00",
-  "published_kst": "12/05 03:00"
- },
- {
-  "category": "원자재",
-  "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/venezuela-oil-contracts-will-be-reviewed-and-could-be-changed-if-opposition-wins-election-adviser-says-5067772",
-  "published_iso": "2026-12-05T02:12:38+09:00",
-  "published_kst": "12/05 02:12"
- },
- {
-  "category": "경제지표",
-  "title": "US consumer sentiment improves further in early December",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678",
-  "published_iso": "2026-12-05T01:00:23+09:00",
-  "published_kst": "12/05 01:00"
- },
- {
-  "category": "원자재",
-  "title": "US natural gas futures fall on mild weather forecast",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/us-natural-gas-futures-fall-on-mild-weather-forecast-93CH-5067664",
-  "published_iso": "2026-12-05T00:44:33+09:00",
-  "published_kst": "12/05 00:44"
- },
- {
-  "category": "경제지표",
-  "title": "Canada’s Ivey PMI falls to four-month low in November",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/canadas-ivey-pmi-falls-to-fourmonth-low-in-november-5067644",
-  "published_iso": "2026-12-05T00:18:24+09:00",
-  "published_kst": "12/05 00:18"
- },
- {
-  "category": "경제지표",
-  "title": "Michigan consumer sentiment rises, surpassing expectations",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/michigan-consumer-sentiment-rises-surpassing-expectations-93CH-5067614",
-  "published_iso": "2026-12-05T00:02:08+09:00",
-  "published_kst": "12/05 00:02"
- },
- {
-  "category": "경제지표",
-  "title": "Soft November jobs report complicates Fed math",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510",
-  "published_iso": "2026-12-04T23:36:44+09:00",
-  "published_kst": "12/04 23:36"
- },
- {
-  "category": "경제지표",
-  "title": "U.S. payrolls unexpectedly drop in November, wage growth eases",
-  "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/us-payrolls-unexpectedly-drop-in-november-5067412",
-  "published_iso": "2026-12-04T23:02:48+09:00",
-  "published_kst": "12/04 23:02"
+  "link": "https://www.investing.com/news/forex-news/which-major-currencies-have-the-strongest-setup-for-the-next-6-to-12-months-93CH-5082053",
+  "published_iso": "2026-12-11T22:34:36+09:00",
+  "published_kst": "12/11 22:34"
  },
  {
   "category": "외환",
-  "title": "U.S. Treasury yields fall after shock payrolls contraction",
+  "title": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
   "summary": "",
-  "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
-  "published_iso": "2026-12-04T22:42:13+09:00",
-  "published_kst": "12/04 22:42"
+  "link": "https://www.investing.com/news/forex-news/where-is-the-us-dollar-headed-after-the-latest-fed-and-inflation-signals-93CH-5082031",
+  "published_iso": "2026-12-11T22:26:05+09:00",
+  "published_kst": "12/11 22:26"
+ },
+ {
+  "category": "외환",
+  "title": "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
+  "summary": "",
+  "link": "https://www.investing.com/news/forex-news/canadian-dollar-remains-near-20month-low-as-fed-rate-outlook-props-up-greenback-5082025",
+  "published_iso": "2026-12-11T22:20:10+09:00",
+  "published_kst": "12/11 22:20"
+ },
+ {
+  "category": "외환",
+  "title": "Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
+  "summary": "",
+  "link": "https://www.investing.com/news/forex-news/citi-advocates-buying-usdcad-after-dovish-boc-elevated-us-cpi-5082024",
+  "published_iso": "2026-12-11T22:20:09+09:00",
+  "published_kst": "12/11 22:20"
+ },
+ {
+  "category": "외환",
+  "title": "Bonds rally worldwide as AI funding scare sends investors running for safety",
+  "summary": "",
+  "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
+  "published_iso": "2026-12-11T22:02:24+09:00",
+  "published_kst": "12/11 22:02"
  },
  {
   "category": "경제지표",
-  "title": "U.S. Nonfarm Payrolls Unexpectedly Decline, Missing Forecasts",
+  "title": "Brazil’s IPCA inflation rises 0.36% in November, above forecasts",
   "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/us-nonfarm-payrolls-unexpectedly-decline-missing-forecasts-93CH-5067402",
-  "published_iso": "2026-12-04T22:32:08+09:00",
-  "published_kst": "12/04 22:32"
- },
- {
-  "category": "외환",
-  "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
-  "summary": "",
-  "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
-  "published_iso": "2026-12-04T22:10:38+09:00",
-  "published_kst": "12/04 22:10"
- },
- {
-  "category": "실적",
-  "title": "Smith & Wesson earnings beat by $0.06, revenue topped estimates",
-  "summary": "",
-  "link": "https://www.investing.com/news/earnings/smith--wesson-earnings-missed-revenue-topped-estimates-5065848",
-  "published_iso": "2026-12-04T21:59:24+09:00",
-  "published_kst": "12/04 21:59"
- },
- {
-  "category": "외환",
-  "title": "Forex option expiries for the NY cut on Dec. 4, 2026",
-  "summary": "",
-  "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
-  "published_iso": "2026-12-04T21:51:25+09:00",
-  "published_kst": "12/04 21:51"
- },
- {
-  "category": "원자재",
-  "title": "Why are Brent Oil Futures sliding today?",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
-  "published_iso": "2026-12-04T21:35:52+09:00",
-  "published_kst": "12/04 21:35"
- },
- {
-  "category": "원자재",
-  "title": "Why is Crude Oil WTI Futures sliding today?",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/why-is-crude-oil-wti-futures-sliding-today-93CH-5067210",
-  "published_iso": "2026-12-04T21:32:02+09:00",
-  "published_kst": "12/04 21:32"
- },
- {
-  "category": "원자재",
-  "title": "How an Omani smugglers’ cove became front line in Iran’s war on shipping",
-  "summary": "",
-  "link": "https://www.investing.com/news/commodities-news/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping-5066307",
-  "published_iso": "2026-12-04T21:18:23+09:00",
-  "published_kst": "12/04 21:18"
+  "link": "https://www.investing.com/news/economic-indicators/brazils-ipca-inflation-rises-036-in-november-above-forecasts-93CH-5081927",
+  "published_iso": "2026-12-11T21:41:52+09:00",
+  "published_kst": "12/11 21:41"
  },
  {
   "category": "경제지표",
-  "title": "Ireland GDP rises 5.9% in Q3 2026, domestic demand up 0.5%",
+  "title": "Brazil economic activity rises 0.1% in October, below forecast",
   "summary": "",
-  "link": "https://www.investing.com/news/economic-indicators/ireland-gdp-rises-59-in-q3-2026-domestic-demand-up-05-93CH-5066967",
-  "published_iso": "2026-12-04T20:36:39+09:00",
-  "published_kst": "12/04 20:36"
+  "link": "https://www.investing.com/news/economic-indicators/brazil-economic-activity-rises-01-in-october-below-forecast-93CH-5081921",
+  "published_iso": "2026-12-11T21:40:18+09:00",
+  "published_kst": "12/11 21:40"
  },
  {
   "category": "실적",
-  "title": "DocuSign shares rise on third-quarter earnings beat, raised guidance",
+  "title": "Comtech earnings missed by $0.23, revenue fell short of estimates",
   "summary": "",
-  "link": "https://www.investing.com/news/earnings/docusign-shares-rise-on-q3-beat-raised-guidance-5065454",
-  "published_iso": "2026-12-04T19:24:55+09:00",
-  "published_kst": "12/04 19:24"
+  "link": "https://www.investing.com/news/earnings/comtech-earnings-missed-by-010-revenue-fell-short-of-estimates-5080760",
+  "published_iso": "2026-12-11T21:20:34+09:00",
+  "published_kst": "12/11 21:20"
  },
  {
   "category": "실적",
-  "title": "SentinelOne climbs on earnings beat and raised outlook",
+  "title": "Lakeland Industries earnings missed by $0.30, revenue fell short of estimates",
   "summary": "",
-  "link": "https://www.investing.com/news/earnings/sentinelone-climbs-on-earnings-beat-and-raised-outlook-5065505",
-  "published_iso": "2026-12-04T19:22:02+09:00",
-  "published_kst": "12/04 19:22"
+  "link": "https://www.investing.com/news/earnings/lakeland-industries-earnings-missed-by-004-revenue-fell-short-of-estimates-5080759",
+  "published_iso": "2026-12-11T21:19:05+09:00",
+  "published_kst": "12/11 21:19"
+ },
+ {
+  "category": "실적",
+  "title": "Johnson Outdoors earnings missed by $0.65, revenue fell short of estimates",
+  "summary": "",
+  "link": "https://www.investing.com/news/earnings/johnson-outdoors-earnings-missed-by-065-revenue-fell-short-of-estimates-5081806",
+  "published_iso": "2026-12-11T21:14:07+09:00",
+  "published_kst": "12/11 21:14"
  },
  {
   "category": "외환",
-  "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+  "title": "Citi sees AUD/USD falling further amid risk-off pressures",
   "summary": "",
-  "link": "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
-  "published_iso": "2026-12-04T18:38:09+09:00",
-  "published_kst": "12/04 18:38"
+  "link": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493",
+  "published_iso": "2026-12-11T19:39:48+09:00",
+  "published_kst": "12/11 19:39"
  },
  {
-  "category": "실적",
-  "title": "Derichebourg shares jump to 11-week high after EBITDA rises 27%",
+  "category": "경제지표",
+  "title": "Will the BoE hike rates next week? Here’s what BofA expects",
   "summary": "",
-  "link": "https://www.investing.com/news/earnings/derichebourg-shares-jump-to-11week-high-after-ebitda-rises-27-5066565",
-  "published_iso": "2026-12-04T18:06:55+09:00",
-  "published_kst": "12/04 18:06"
+  "link": "https://www.investing.com/news/economic-indicators/will-the-boe-hike-rates-next-week-heres-what-bofa-expects-5081464",
+  "published_iso": "2026-12-11T19:24:11+09:00",
+  "published_kst": "12/11 19:24"
  },
  {
-  "category": "실적",
-  "title": "D’Ieteren shares fall 3% after 2026 profit outlook cut on automotive weakness",
+  "category": "경제지표",
+  "title": "Bank of England sees modest UK growth, elevated inflation persists",
   "summary": "",
-  "link": "https://www.investing.com/news/earnings/dieteren-shares-fall-3-after-2026-profit-outlook-cut-on-automotive-weakness-5066469",
-  "published_iso": "2026-12-04T17:28:48+09:00",
-  "published_kst": "12/04 17:28"
+  "link": "https://www.investing.com/news/economic-indicators/bank-of-england-sees-modest-uk-growth-elevated-inflation-persists-93CH-5081430",
+  "published_iso": "2026-12-11T18:44:36+09:00",
+  "published_kst": "12/11 18:44"
  },
  {
-  "category": "실적",
-  "title": "LPP shares jump 8% after record third-quarter revenue and profit",
+  "category": "경제지표",
+  "title": "Italy industrial output posts modest rise in October",
   "summary": "",
-  "link": "https://www.investing.com/news/earnings/lpp-shares-jump-8-after-record-thirdquarter-revenue-and-profit-5066435",
-  "published_iso": "2026-12-04T17:22:32+09:00",
-  "published_kst": "12/04 17:22"
+  "link": "https://www.investing.com/news/economic-indicators/italy-industrial-output-posts-modest-rise-in-october-5081390",
+  "published_iso": "2026-12-11T18:18:20+09:00",
+  "published_kst": "12/11 18:18"
+ },
+ {
+  "category": "경제지표",
+  "title": "Italy industrial output rises 0.2% in October, beats forecasts",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/italy-industrial-output-rises-02-in-october-beats-forecasts-93CH-5081378",
+  "published_iso": "2026-12-11T18:14:14+09:00",
+  "published_kst": "12/11 18:14"
+ },
+ {
+  "category": "경제지표",
+  "title": "UK GDP stalls in October as services weaken, AI-linked sectors offer support",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/uk-gdp-stalls-in-october-missing-forecasts-as-manufacturing-output-falls-5081179",
+  "published_iso": "2026-12-11T17:20:16+09:00",
+  "published_kst": "12/11 17:20"
+ },
+ {
+  "category": "경제지표",
+  "title": "France November inflation falls 0.7% monthly, rises 2.8% yearly",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/france-november-inflation-falls-07-monthly-rises-28-yearly-93CH-5081241",
+  "published_iso": "2026-12-11T16:54:27+09:00",
+  "published_kst": "12/11 16:54"
+ },
+ {
+  "category": "경제지표",
+  "title": "French inflation slows to 3.1% in November",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/french-inflation-slows-to-31-in-november-5081231",
+  "published_iso": "2026-12-11T16:48:21+09:00",
+  "published_kst": "12/11 16:48"
+ },
+ {
+  "category": "경제지표",
+  "title": "Sweden inflation hits 1.9% in November, near central bank target",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/sweden-inflation-hits-19-in-november-near-central-bank-target-93CH-5081206",
+  "published_iso": "2026-12-11T16:29:36+09:00",
+  "published_kst": "12/11 16:29"
  }
 ]
