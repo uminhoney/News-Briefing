@@ -389,58 +389,82 @@ def _gemini_models() -> list[str]:
     return GEMINI_MODEL_CANDIDATES
 
 
+def _err_summary(status: int, body: str) -> str:
+    """응답 본문에서 핵심 메시지만 뽑아 한 줄로 요약"""
+    try:
+        msg = json.loads(body).get("error", {}).get("message", body)
+    except Exception:
+        msg = body
+    return f"HTTP {status} {' '.join(str(msg).split())[:110]}"
+
+
+NO_SEARCH_NOTE = ("\n\n[참고] 이번 호출에서는 웹 검색을 사용할 수 없습니다. 위 수집 기사와 "
+                  "시세 스냅샷에 없는 정보(경제 캘린더, 프리마켓 등)는 추측하지 말고 "
+                  "'확인 불가'라고 짧게 표기하세요.")
+
+
 def _call_gemini(user_prompt: str) -> str:
     """Google Gemini API (무료 티어). 모델 후보를 순서대로 시도하고,
-    실패 시 HTTP 상태코드와 응답 본문을 로그에 남겨 원인을 알 수 있게 함."""
+    각 모델마다 'Google 검색 연동 ON → OFF' 순으로 시도.
+    (검색 연동은 무료 키에서 쿼터가 0이라 429가 날 수 있음)"""
     api_key = os.environ["GEMINI_API_KEY"]
-    errors = []
+    summary = []  # 모델별 최종 결과 (알림용)
 
     for model in _gemini_models():
         url = (f"https://generativelanguage.googleapis.com/v1beta/models/"
                f"{model}:generateContent")
         gen_cfg = {"maxOutputTokens": 16384, "temperature": 0.4}
         if model.startswith("gemini-2.5"):
-            # 2.5 계열은 내부 '생각'이 출력 한도를 소모해 본문이 잘릴 수 있어 상한 설정
             gen_cfg["thinkingConfig"] = {"thinkingBudget": 1024}
-        payload = {
-            "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
-            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-            "tools": [{"google_search": {}}],
-            "generationConfig": gen_cfg,
-        }
 
-        for attempt in range(3):
-            try:
-                resp = requests.post(url, params={"key": api_key},
-                                     json=payload, timeout=300)
-                if resp.status_code != 200:
-                    body = resp.text[:500].replace(api_key, "***")
-                    msg = f"HTTP {resp.status_code}: {body}"
-                    print(f"[WARN] Gemini 실패 model={model} "
-                          f"(시도 {attempt+1}/3) {msg}", file=sys.stderr)
-                    errors.append(f"{model} → {msg[:200]}")
-                    # 모델 없음/종료/요청 형식 오류/키 문제는 재시도해도 소용없음 → 다음 모델
-                    if resp.status_code in (400, 401, 403, 404):
-                        break
-                    time.sleep(20)  # 429/5xx: 잠시 대기 후 재시도
-                    continue
-                data = resp.json()
-                cand = (data.get("candidates") or [{}])[0]
-                parts = cand.get("content", {}).get("parts", [])
-                text = "\n".join(p.get("text", "") for p in parts).strip()
-                if cand.get("finishReason") == "MAX_TOKENS":
-                    raise ValueError("출력이 토큰 한도로 잘림")
-                if text:
-                    print(f"[INFO] Gemini 모델 사용: {model}")
-                    return text
-                raise ValueError(f"빈 응답: {json.dumps(data)[:300]}")
-            except Exception as e:
-                print(f"[WARN] Gemini 처리 오류 model={model} "
-                      f"(시도 {attempt+1}/3): {e}", file=sys.stderr)
-                errors.append(f"{model} → {str(e)[:200]}")
-                time.sleep(20)
+        for use_search in (True, False):
+            prompt = user_prompt if use_search else user_prompt + NO_SEARCH_NOTE
+            payload = {
+                "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": gen_cfg,
+            }
+            if use_search:
+                payload["tools"] = [{"google_search": {}}]
+            tag = f"{model}{'+검색' if use_search else ''}"
 
-    raise RuntimeError("Gemini 호출 실패 — " + " | ".join(errors[-4:]))
+            last = ""
+            for attempt in range(2):
+                try:
+                    resp = requests.post(url, params={"key": api_key},
+                                         json=payload, timeout=300)
+                    if resp.status_code != 200:
+                        last = _err_summary(resp.status_code,
+                                            resp.text.replace(api_key, "***"))
+                        print(f"[WARN] Gemini 실패 {tag} (시도 {attempt+1}/2) "
+                              f"{resp.text[:500]}".replace(api_key, "***"),
+                              file=sys.stderr)
+                        if resp.status_code in (401, 403, 404):
+                            break          # 재시도 무의미
+                        if resp.status_code in (400,) or attempt == 1:
+                            break
+                        time.sleep(15)     # 429/5xx: 잠시 후 한 번 더
+                        continue
+                    data = resp.json()
+                    cand = (data.get("candidates") or [{}])[0]
+                    parts = cand.get("content", {}).get("parts", [])
+                    text = "\n".join(p.get("text", "") for p in parts).strip()
+                    if cand.get("finishReason") == "MAX_TOKENS":
+                        last = "출력 토큰 한도로 잘림"
+                        continue
+                    if text:
+                        print(f"[INFO] Gemini 사용: {tag}")
+                        return text
+                    last = "빈 응답"
+                except Exception as e:
+                    last = f"예외 {str(e)[:100]}"
+                    print(f"[WARN] Gemini 오류 {tag}: {e}", file=sys.stderr)
+                    time.sleep(10)
+            summary.append(f"• {tag} → {last}")
+            if last.startswith("HTTP 404"):
+                break  # 모델 자체가 없으면 검색 OFF로 재시도해도 동일
+
+    raise RuntimeError("Gemini 호출 실패\n" + "\n".join(summary))
 
 
 def _call_anthropic(user_prompt: str) -> str:
@@ -577,7 +601,7 @@ def _notify_failure(err: Exception):
     if not token or not chat_id:
         return
     try:
-        text = ("⚠️ 브리핑 생성 실패\n" + str(err)[:900] +
+        text = ("⚠️ 브리핑 생성 실패\n" + str(err)[:3000] +
                 "\n\nGitHub → Actions 탭에서 로그를 확인하세요.")
         requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                       json={"chat_id": chat_id, "text": text}, timeout=30)
