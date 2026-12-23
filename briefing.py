@@ -372,44 +372,75 @@ def generate_briefing(mode: str, articles: list[dict], snapshot: str,
     raise RuntimeError("GEMINI_API_KEY 또는 ANTHROPIC_API_KEY 중 하나를 등록하세요")
 
 
+# 사용할 모델 후보 (앞에서부터 시도, 404/종료 등으로 실패하면 다음 모델로 자동 전환)
+# GEMINI_MODEL 환경변수(저장소 Variables)에 쉼표로 지정하면 그 목록이 우선 사용됨
+GEMINI_MODEL_CANDIDATES = [
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+]
+
+
+def _gemini_models() -> list[str]:
+    custom = os.environ.get("GEMINI_MODEL", "").strip()
+    if custom:
+        return [m.strip() for m in custom.split(",") if m.strip()]
+    return GEMINI_MODEL_CANDIDATES
+
+
 def _call_gemini(user_prompt: str) -> str:
-    """Google Gemini API (무료 티어, aistudio.google.com에서 카드 등록 없이 발급).
-    Google Search grounding으로 경제 캘린더·프리마켓 등 최신 정보 보완."""
+    """Google Gemini API (무료 티어). 모델 후보를 순서대로 시도하고,
+    실패 시 HTTP 상태코드와 응답 본문을 로그에 남겨 원인을 알 수 있게 함."""
     api_key = os.environ["GEMINI_API_KEY"]
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    url = (f"https://generativelanguage.googleapis.com/v1beta/models/"
-           f"{model}:generateContent")
-    payload = {
-        "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
-        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-        "tools": [{"google_search": {}}],
-        "generationConfig": {
-            "maxOutputTokens": 16384,   # 본문 잘림 방지 (한글 3,500자 + 링크 여유분)
-            "temperature": 0.4,
-            # Gemini 2.5는 내부 '생각(thinking)'이 출력 한도를 소모해 본문이
-            # 중간에 잘릴 수 있음 → 생각 분량에 상한 설정
-            "thinkingConfig": {"thinkingBudget": 1024},
-        },
-    }
-    for attempt in range(3):
-        try:
-            resp = requests.post(url, params={"key": api_key},
-                                 json=payload, timeout=300)
-            resp.raise_for_status()
-            data = resp.json()
-            cand = (data.get("candidates") or [{}])[0]
-            parts = cand.get("content", {}).get("parts", [])
-            text = "\n".join(p.get("text", "") for p in parts).strip()
-            if cand.get("finishReason") == "MAX_TOKENS":
-                raise ValueError("출력이 토큰 한도로 잘림 — 재시도")
-            if text:
-                return text
-            raise ValueError(f"빈 응답: {json.dumps(data)[:300]}")
-        except Exception as e:
-            print(f"[WARN] Gemini API 호출 실패 (시도 {attempt+1}/3): {e}",
-                  file=sys.stderr)
-            time.sleep(20)  # 무료 티어 분당 요청 제한 대비 대기
-    raise RuntimeError("Gemini API 호출 3회 실패")
+    errors = []
+
+    for model in _gemini_models():
+        url = (f"https://generativelanguage.googleapis.com/v1beta/models/"
+               f"{model}:generateContent")
+        gen_cfg = {"maxOutputTokens": 16384, "temperature": 0.4}
+        if model.startswith("gemini-2.5"):
+            # 2.5 계열은 내부 '생각'이 출력 한도를 소모해 본문이 잘릴 수 있어 상한 설정
+            gen_cfg["thinkingConfig"] = {"thinkingBudget": 1024}
+        payload = {
+            "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+            "tools": [{"google_search": {}}],
+            "generationConfig": gen_cfg,
+        }
+
+        for attempt in range(3):
+            try:
+                resp = requests.post(url, params={"key": api_key},
+                                     json=payload, timeout=300)
+                if resp.status_code != 200:
+                    body = resp.text[:500].replace(api_key, "***")
+                    msg = f"HTTP {resp.status_code}: {body}"
+                    print(f"[WARN] Gemini 실패 model={model} "
+                          f"(시도 {attempt+1}/3) {msg}", file=sys.stderr)
+                    errors.append(f"{model} → {msg[:200]}")
+                    # 모델 없음/종료/요청 형식 오류/키 문제는 재시도해도 소용없음 → 다음 모델
+                    if resp.status_code in (400, 401, 403, 404):
+                        break
+                    time.sleep(20)  # 429/5xx: 잠시 대기 후 재시도
+                    continue
+                data = resp.json()
+                cand = (data.get("candidates") or [{}])[0]
+                parts = cand.get("content", {}).get("parts", [])
+                text = "\n".join(p.get("text", "") for p in parts).strip()
+                if cand.get("finishReason") == "MAX_TOKENS":
+                    raise ValueError("출력이 토큰 한도로 잘림")
+                if text:
+                    print(f"[INFO] Gemini 모델 사용: {model}")
+                    return text
+                raise ValueError(f"빈 응답: {json.dumps(data)[:300]}")
+            except Exception as e:
+                print(f"[WARN] Gemini 처리 오류 model={model} "
+                      f"(시도 {attempt+1}/3): {e}", file=sys.stderr)
+                errors.append(f"{model} → {str(e)[:200]}")
+                time.sleep(20)
+
+    raise RuntimeError("Gemini 호출 실패 — " + " | ".join(errors[-4:]))
 
 
 def _call_anthropic(user_prompt: str) -> str:
@@ -540,5 +571,24 @@ def main():
         send_telegram(briefing)
 
 
+def _notify_failure(err: Exception):
+    """브리핑 생성/발송이 실패하면 텔레그램으로 원인을 알림 (며칠간 모르고 지나가는 것 방지)"""
+    token, chat_id = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat_id:
+        return
+    try:
+        text = ("⚠️ 브리핑 생성 실패\n" + str(err)[:900] +
+                "\n\nGitHub → Actions 탭에서 로그를 확인하세요.")
+        requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                      json={"chat_id": chat_id, "text": text}, timeout=30)
+    except Exception as e:
+        print(f"[WARN] 실패 알림 발송 실패: {e}", file=sys.stderr)
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as e:
+        if "--dry-run" not in sys.argv and "collect" not in sys.argv:
+            _notify_failure(e)
+        raise
