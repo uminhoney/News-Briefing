@@ -1,5 +1,237 @@
 [
  {
+  "category": "경제",
+  "title": "Israel’s central bank governor Amir Yaron announces his resignation",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+  "published_iso": "2026-12-27T22:42:19+09:00",
+  "published_kst": "12/27 22:42"
+ },
+ {
+  "category": "경제",
+  "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+  "published_iso": "2026-12-27T22:27:13+09:00",
+  "published_kst": "12/27 22:27"
+ },
+ {
+  "category": "국내경제",
+  "title": "골드만삭스의 2026년 10대 전망, 무엇이 맞고 틀렸나",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2219193",
+  "published_iso": "2026-12-27T22:27:13+09:00",
+  "published_kst": "12/27 22:27"
+ },
+ {
+  "category": "원자재",
+  "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+  "summary": "",
+  "link": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+  "published_iso": "2026-12-27T22:18:22+09:00",
+  "published_kst": "12/27 22:18"
+ },
+ {
+  "category": "주식시장",
+  "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+  "published_iso": "2026-12-27T21:45:04+09:00",
+  "published_kst": "12/27 21:45"
+ },
+ {
+  "category": "경제",
+  "title": "Iran prioritises military spending as war squeezes finances",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+  "published_iso": "2026-12-27T20:55:01+09:00",
+  "published_kst": "12/27 20:55"
+ },
+ {
+  "category": "경제",
+  "title": "China completes US trade barrier probes, holds back findings",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+  "published_iso": "2026-12-27T20:54:26+09:00",
+  "published_kst": "12/27 20:54"
+ },
+ {
+  "category": "국내주식",
+  "title": "7세대 HBM 본격 개막…삼성·SK 반도체 점유율 격돌",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219185",
+  "published_iso": "2026-12-27T17:41:46+09:00",
+  "published_kst": "12/27 17:41"
+ },
+ {
+  "category": "국내주식",
+  "title": "새해 첫 토요일 사장단 소집한 이재용… 만찬 메뉴는 ‘미래 먹거리’",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219184",
+  "published_iso": "2026-12-27T17:11:12+09:00",
+  "published_kst": "12/27 17:11"
+ },
+ {
+  "category": "주식시장",
+  "title": "UBS names top small- and mid-cap biotech picks for 2027",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
+  "published_iso": "2026-12-27T17:04:11+09:00",
+  "published_kst": "12/27 17:04"
+ },
+ {
+  "category": "국내주식",
+  "title": "UBS, 2027년 중소형 바이오주 최선호 13종목 선정",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219183",
+  "published_iso": "2026-12-27T17:04:11+09:00",
+  "published_kst": "12/27 17:04"
+ },
+ {
+  "category": "주식시장",
+  "title": "China securities group urges coordinated support to stabilize stock market: report",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+  "published_iso": "2026-12-27T15:41:51+09:00",
+  "published_kst": "12/27 15:41"
+ },
+ {
+  "category": "국내주식",
+  "title": "중국 증권업협회, 증시 안정을 위한 정책 공조 강화 촉구",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219181",
+  "published_iso": "2026-12-27T15:41:51+09:00",
+  "published_kst": "12/27 15:41"
+ },
+ {
+  "category": "주식시장",
+  "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+  "published_iso": "2026-12-27T14:36:19+09:00",
+  "published_kst": "12/27 14:36"
+ },
+ {
+  "category": "국내주식",
+  "title": "이스라엘, 베이루트 인근서 헤즈볼라 군사령관 사살",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2219179",
+  "published_iso": "2026-12-27T14:29:02+09:00",
+  "published_kst": "12/27 14:29"
+ },
+ {
+  "category": "주식시장",
+  "title": "Israel kills Hezbollah military commander near Beirut",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+  "published_iso": "2026-12-27T14:28:25+09:00",
+  "published_kst": "12/27 14:28"
+ },
+ {
+  "category": "경제",
+  "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+  "summary": "",
+  "link": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+  "published_iso": "2026-12-27T13:20:41+09:00",
+  "published_kst": "12/27 13:20"
+ },
+ {
+  "category": "국내경제",
+  "title": "중국 기업 결제 계좌, AI 활용 사이버 공격 피해…차이신",
+  "summary": "",
+  "link": "https://kr.investing.com/news/economy-news/article-2219178",
+  "published_iso": "2026-12-27T13:20:41+09:00",
+  "published_kst": "12/27 13:20"
+ },
+ {
+  "category": "주식시장",
+  "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+  "published_iso": "2026-12-27T12:09:24+09:00",
+  "published_kst": "12/27 12:09"
+ },
+ {
+  "category": "국내주식",
+  "title": "머스크 “SpaceX, 추가 활성화된 아동 계좌에 주식 2주씩 지급”",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219174",
+  "published_iso": "2026-12-27T12:09:24+09:00",
+  "published_kst": "12/27 12:09"
+ },
+ {
+  "category": "경제지표",
+  "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+  "summary": "",
+  "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+  "published_iso": "2026-12-27T11:48:21+09:00",
+  "published_kst": "12/27 11:48"
+ },
+ {
+  "category": "주식시장",
+  "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+  "published_iso": "2026-12-27T11:30:25+09:00",
+  "published_kst": "12/27 11:30"
+ },
+ {
+  "category": "주식시장",
+  "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+  "published_iso": "2026-12-27T09:42:15+09:00",
+  "published_kst": "12/27 09:42"
+ },
+ {
+  "category": "주식시장",
+  "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+  "published_iso": "2026-12-27T09:25:33+09:00",
+  "published_kst": "12/27 09:25"
+ },
+ {
+  "category": "국내주식",
+  "title": "SK하이닉스, 차세대 HBM4E 칩 양산 시작",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219170",
+  "published_iso": "2026-12-27T09:25:33+09:00",
+  "published_kst": "12/27 09:25"
+ },
+ {
+  "category": "국내주식",
+  "title": "미국 수출 통제 ’5번째 도미노’…대만 대형 ODM 독주·중국 AI 고립 심화",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219168",
+  "published_iso": "2026-12-27T09:05:52+09:00",
+  "published_kst": "12/27 09:05"
+ },
+ {
+  "category": "국내주식",
+  "title": "[분석] 스마트폰 매출 최고치의 이면…메모리발 가격 인상이 키웠다",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219167",
+  "published_iso": "2026-12-27T08:35:30+09:00",
+  "published_kst": "12/27 08:35"
+ },
+ {
+  "category": "주식시장",
+  "title": "Coinbase says hackers exploited bug to steal corporate cash",
+  "summary": "",
+  "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+  "published_iso": "2026-12-27T08:30:24+09:00",
+  "published_kst": "12/27 08:30"
+ },
+ {
+  "category": "국내주식",
+  "title": "삼성·LG, 데이터센터 냉각부터 제조 AX까지 ’AI 인프라 총력전’",
+  "summary": "",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2219164",
+  "published_iso": "2026-12-27T08:05:23+09:00",
+  "published_kst": "12/27 08:05"
+ },
+ {
   "category": "국내주식",
   "title": "[기자수첩] 전화비만 나가는 KFC코리아의 ’빈껍데기’ 콜센터",
   "summary": "",
